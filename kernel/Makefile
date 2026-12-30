@@ -33,6 +33,7 @@ kernel/kernel.o \
 kernel/panic.o \
 kernel/multiboot.o \
 kernel/pmm.o \
+kernel/kheap.o \
 
 OBJS=\
 $(ARCHDIR)/crti.o \
